@@ -75,7 +75,7 @@ This watchlist includes science fiction as well as stories about real people and
 
 ## Devs
 
-![Devs](/assets/img/Sci-Fi/compressed%20devs.jpeg){: .w-50 .left}
+![Devs](/assets/img/Sci-Fi/devs.jpeg){: .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
