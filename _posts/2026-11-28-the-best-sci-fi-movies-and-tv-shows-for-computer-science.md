@@ -15,7 +15,7 @@ Today, I want to share my perspective on some of the best movies and TV shows to
 
 This watchlist includes science fiction as well as stories about real people and events connected to computing.
 
-## Categories in this watchlist
+### Categories in this watchlist
 
 - **Documentaries:** Films about real people and events, such as  Edward Snowden.
 - **Biographical and historical dramas:** Dramatized stories about people and events that helped shape computing.
@@ -23,19 +23,9 @@ This watchlist includes science fiction as well as stories about real people and
 - **AI and robotics:** Stories about artificial intelligence, robots, and what it means to be human.
 - **Cybersecurity and surveillance:** Stories about privacy, hacking, and digital monitoring.
 
-## 3 Body Problem
+### 3 Body Problem
 
-![3 Body Problem](/assets/img/Sci-Fi/3bodyproblem.jpeg){: .w-50 .left}
-
-**Type:** TV series  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Altered Carbon
-
-![Altered Carbon](/assets/img/Sci-Fi/alteredcarbon.jpeg){: .w-50 .left}
+![3 Body Problem](/assets/img/Sci-Fi/3bodyproblem.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -43,9 +33,19 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Automata
+### Altered Carbon
 
-![Automata](/assets/img/Sci-Fi/automata.jpeg){: .w-50 .left}
+![Altered Carbon](/assets/img/Sci-Fi/alteredcarbon.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** TV series  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Automata
+
+![Automata](/assets/img/Sci-Fi/automata.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
 **Recommendation:** ----  
@@ -53,9 +53,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Black Mirror
+### Black Mirror
 
-![Black Mirror](/assets/img/Sci-Fi/blackmirror.jpeg){: .w-50 .left}
+![Black Mirror](/assets/img/Sci-Fi/blackmirror.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -63,9 +63,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Citizenfour
+### Citizenfour
 
-![Citizenfour](/assets/img/Sci-Fi/citizenfour.jpeg){: .w-50 .left}
+![Citizenfour](/assets/img/Sci-Fi/citizenfour.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Documentary  
 **Recommendation:** ----  
@@ -73,39 +73,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Devs
+### Devs
 
-![Devs](/assets/img/Sci-Fi/devs.jpeg){: .w-50 .left}
-
-**Type:** TV series  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Ex Machina
-
-![Ex Machina](/assets/img/Sci-Fi/exmachina.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Ghost in the Shell
-
-![Ghost in the Shell](/assets/img/Sci-Fi/ghostintheshell.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Halt and Catch Fire
-
-![Halt and Catch Fire](/assets/img/Sci-Fi/haltandcatch.jpeg){: .w-50 .left}
+![Devs](/assets/img/Sci-Fi/devs.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -113,9 +83,29 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Humans
+### Ex Machina
 
-![Humans](/assets/img/Sci-Fi/humans.jpeg){: .w-50 .left}
+![Ex Machina](/assets/img/Sci-Fi/exmachina.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Ghost in the Shell
+
+![Ghost in the Shell](/assets/img/Sci-Fi/ghostintheshell.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Halt and Catch Fire
+
+![Halt and Catch Fire](/assets/img/Sci-Fi/haltandcatch.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -123,39 +113,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## The Imitation Game
+### Humans
 
-![The Imitation Game](/assets/img/Sci-Fi/imitationgame.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## M3GAN
-
-![M3GAN](/assets/img/Sci-Fi/m3gan.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## The Matrix
-
-![The Matrix](/assets/img/Sci-Fi/matrix.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Mr. Robot
-
-![Mr. Robot](/assets/img/Sci-Fi/mrrobot.jpeg){: .w-50 .left}
+![Humans](/assets/img/Sci-Fi/humans.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -163,9 +123,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Next
+### The Imitation Game
 
-![Next](/assets/img/Sci-Fi/next.jpeg){: .w-50 .left}
+![The Imitation Game](/assets/img/Sci-Fi/imitationgame.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
 **Recommendation:** ----  
@@ -173,9 +133,29 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Pantheon
+### M3GAN
 
-![Pantheon](/assets/img/Sci-Fi/pantheon.jpeg){: .w-50 .left}
+![M3GAN](/assets/img/Sci-Fi/m3gan.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### The Matrix
+
+![The Matrix](/assets/img/Sci-Fi/matrix.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Mr. Robot
+
+![Mr. Robot](/assets/img/Sci-Fi/mrrobot.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -183,9 +163,19 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Person of Interest
+### Next
 
-![Person of Interest](/assets/img/Sci-Fi/personofinterest.jpeg){: .w-50 .left}
+![Next](/assets/img/Sci-Fi/next.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Pantheon
+
+![Pantheon](/assets/img/Sci-Fi/pantheon.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -193,39 +183,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Paprika
+### Person of Interest
 
-![Paprika](/assets/img/Sci-Fi/paprika.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Primer
-
-![Primer](/assets/img/Sci-Fi/primer.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Ready Player One
-
-![Ready Player One](/assets/img/Sci-Fi/readyplayerone.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Severance
-
-![Severance](/assets/img/Sci-Fi/severance.jpeg){: .w-50 .left}
+![Person of Interest](/assets/img/Sci-Fi/personofinterest.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -233,9 +193,39 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Silicon Valley
+### Paprika
 
-![Silicon Valley](/assets/img/Sci-Fi/siliconvalley.jpeg){: .w-50 .left}
+![Paprika](/assets/img/Sci-Fi/paprika.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Primer
+
+![Primer](/assets/img/Sci-Fi/primer.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Ready Player One
+
+![Ready Player One](/assets/img/Sci-Fi/readyplayerone.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Severance
+
+![Severance](/assets/img/Sci-Fi/severance.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -243,59 +233,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Snowden
+### Silicon Valley
 
-![Snowden](/assets/img/Sci-Fi/snowden.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Source Code
-
-![Source Code](/assets/img/Sci-Fi/sourcecode.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Tau
-
-![Tau](/assets/img/Sci-Fi/tau.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## The Amateur
-
-![The Amateur](/assets/img/Sci-Fi/theamateur.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## The Creator
-
-![The Creator](/assets/img/Sci-Fi/thecreator.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## The Peripheral
-
-![The Peripheral](/assets/img/Sci-Fi/theperipheral.jpeg){: .w-50 .left}
+![Silicon Valley](/assets/img/Sci-Fi/siliconvalley.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -303,19 +243,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## The Zero Theorem
+### Snowden
 
-![The Zero Theorem](/assets/img/Sci-Fi/thezerotheorem.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Transcendence
-
-![Transcendence](/assets/img/Sci-Fi/transendence.jpeg){: .w-50 .left}
+![Snowden](/assets/img/Sci-Fi/snowden.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
 **Recommendation:** ----  
@@ -323,9 +253,49 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Travelers
+### Source Code
 
-![Travelers](/assets/img/Sci-Fi/travellers.jpeg){: .w-50 .left}
+![Source Code](/assets/img/Sci-Fi/sourcecode.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Tau
+
+![Tau](/assets/img/Sci-Fi/tau.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### The Amateur
+
+![The Amateur](/assets/img/Sci-Fi/theamateur.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### The Creator
+
+![The Creator](/assets/img/Sci-Fi/thecreator.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### The Peripheral
+
+![The Peripheral](/assets/img/Sci-Fi/theperipheral.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -333,19 +303,9 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Tron: Legacy
+### The Zero Theorem
 
-![Tron: Legacy](/assets/img/Sci-Fi/tronlegacy.jpeg){: .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-## Upgrade
-
-![Upgrade](/assets/img/Sci-Fi/upgrade.jpeg){: .w-50 .left}
+![The Zero Theorem](/assets/img/Sci-Fi/thezerotheorem.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
 **Recommendation:** ----  
@@ -353,9 +313,19 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Upload
+### Transcendence
 
-![Upload](/assets/img/Sci-Fi/upload.jpeg){: .w-50 .left}
+![Transcendence](/assets/img/Sci-Fi/transendence.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Travelers
+
+![Travelers](/assets/img/Sci-Fi/travellers.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -363,9 +333,29 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Westworld
+### Tron: Legacy
 
-![Westworld](/assets/img/Sci-Fi/westworld.jpeg){: .w-50 .left}
+![Tron: Legacy](/assets/img/Sci-Fi/tronlegacy.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Upgrade
+
+![Upgrade](/assets/img/Sci-Fi/upgrade.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Upload
+
+![Upload](/assets/img/Sci-Fi/upload.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
@@ -373,7 +363,17 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
-## Final thoughts
+### Westworld
+
+![Westworld](/assets/img/Sci-Fi/westworld.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** TV series  
+**Recommendation:** ----  
+**Best for:** ----  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+### Final thoughts
 
 These films and shows can make the computer science journey more engaging, especially when you are just getting started. They can introduce new ideas, encourage curiosity, and help you stay motivated as you build your skills and work on your own projects.
 {: style="text-align: justify;"}
