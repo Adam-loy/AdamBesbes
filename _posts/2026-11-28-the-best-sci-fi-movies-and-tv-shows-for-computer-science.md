@@ -33,6 +33,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Altered Carbon
 
 ![Altered Carbon](/assets/img/Sci-Fi/alteredcarbon.jpeg){: width="972" height="589"  .w-50 .left}
@@ -43,6 +44,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Automata
 
 ![Automata](/assets/img/Sci-Fi/automata.jpeg){: width="972" height="589"  .w-50 .left}
@@ -53,6 +55,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Black Mirror
 
 ![Black Mirror](/assets/img/Sci-Fi/blackmirror.jpeg){: width="972" height="589"  .w-50 .left}
@@ -63,6 +66,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Citizenfour
 
 ![Citizenfour](/assets/img/Sci-Fi/citizenfour.jpeg){: width="972" height="589"  .w-50 .left}
@@ -73,6 +77,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Devs
 
 ![Devs](/assets/img/Sci-Fi/devs.jpeg){: width="972" height="589"  .w-50 .left}
@@ -83,6 +88,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Ex Machina
 
 ![Ex Machina](/assets/img/Sci-Fi/exmachina.jpeg){: width="972" height="589"  .w-50 .left}
@@ -93,6 +99,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Ghost in the Shell
 
 ![Ghost in the Shell](/assets/img/Sci-Fi/ghostintheshell.jpeg){: width="972" height="589"  .w-50 .left}
@@ -103,6 +110,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Halt and Catch Fire
 
 ![Halt and Catch Fire](/assets/img/Sci-Fi/haltandcatch.jpeg){: width="972" height="589"  .w-50 .left}
@@ -113,6 +121,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Humans
 
 ![Humans](/assets/img/Sci-Fi/humans.jpeg){: width="972" height="589"  .w-50 .left}
@@ -123,6 +132,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### The Imitation Game
 
 ![The Imitation Game](/assets/img/Sci-Fi/imitationgame.jpeg){: width="972" height="589"  .w-50 .left}
@@ -133,6 +143,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### M3GAN
 
 ![M3GAN](/assets/img/Sci-Fi/m3gan.jpeg){: width="972" height="589"  .w-50 .left}
@@ -143,6 +154,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### The Matrix
 
 ![The Matrix](/assets/img/Sci-Fi/matrix.jpeg){: width="972" height="589"  .w-50 .left}
@@ -153,6 +165,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Mr. Robot
 
 ![Mr. Robot](/assets/img/Sci-Fi/mrrobot.jpeg){: width="972" height="589"  .w-50 .left}
@@ -163,6 +176,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Next
 
 ![Next](/assets/img/Sci-Fi/next.jpeg){: width="972" height="589"  .w-50 .left}
@@ -173,6 +187,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Pantheon
 
 ![Pantheon](/assets/img/Sci-Fi/pantheon.jpeg){: width="972" height="589"  .w-50 .left}
@@ -183,6 +198,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Person of Interest
 
 ![Person of Interest](/assets/img/Sci-Fi/personofinterest.jpeg){: width="972" height="589"  .w-50 .left}
@@ -193,6 +209,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Paprika
 
 ![Paprika](/assets/img/Sci-Fi/paprika.jpeg){: width="972" height="589"  .w-50 .left}
@@ -203,6 +220,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Primer
 
 ![Primer](/assets/img/Sci-Fi/primer.jpeg){: width="972" height="589"  .w-50 .left}
@@ -213,6 +231,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Ready Player One
 
 ![Ready Player One](/assets/img/Sci-Fi/readyplayerone.jpeg){: width="972" height="589"  .w-50 .left}
@@ -223,6 +242,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Severance
 
 ![Severance](/assets/img/Sci-Fi/severance.jpeg){: width="972" height="589"  .w-50 .left}
@@ -233,6 +253,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Silicon Valley
 
 ![Silicon Valley](/assets/img/Sci-Fi/siliconvalley.jpeg){: width="972" height="589"  .w-50 .left}
@@ -243,6 +264,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Snowden
 
 ![Snowden](/assets/img/Sci-Fi/snowden.jpeg){: width="972" height="589"  .w-50 .left}
@@ -253,6 +275,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Source Code
 
 ![Source Code](/assets/img/Sci-Fi/sourcecode.jpeg){: width="972" height="589"  .w-50 .left}
@@ -263,6 +286,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Tau
 
 ![Tau](/assets/img/Sci-Fi/tau.jpeg){: width="972" height="589"  .w-50 .left}
@@ -273,6 +297,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### The Amateur
 
 ![The Amateur](/assets/img/Sci-Fi/theamateur.jpeg){: width="972" height="589"  .w-50 .left}
@@ -283,6 +308,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### The Creator
 
 ![The Creator](/assets/img/Sci-Fi/thecreator.jpeg){: width="972" height="589"  .w-50 .left}
@@ -293,6 +319,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### The Peripheral
 
 ![The Peripheral](/assets/img/Sci-Fi/theperipheral.jpeg){: width="972" height="589"  .w-50 .left}
@@ -303,6 +330,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### The Zero Theorem
 
 ![The Zero Theorem](/assets/img/Sci-Fi/thezerotheorem.jpeg){: width="972" height="589"  .w-50 .left}
@@ -313,6 +341,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Transcendence
 
 ![Transcendence](/assets/img/Sci-Fi/transendence.jpeg){: width="972" height="589"  .w-50 .left}
@@ -323,6 +352,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Travelers
 
 ![Travelers](/assets/img/Sci-Fi/travellers.jpeg){: width="972" height="589"  .w-50 .left}
@@ -333,6 +363,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Tron: Legacy
 
 ![Tron: Legacy](/assets/img/Sci-Fi/tronlegacy.jpeg){: width="972" height="589"  .w-50 .left}
@@ -343,6 +374,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Upgrade
 
 ![Upgrade](/assets/img/Sci-Fi/upgrade.jpeg){: width="972" height="589"  .w-50 .left}
@@ -353,6 +385,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Upload
 
 ![Upload](/assets/img/Sci-Fi/upload.jpeg){: width="972" height="589"  .w-50 .left}
@@ -363,6 +396,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Westworld
 
 ![Westworld](/assets/img/Sci-Fi/westworld.jpeg){: width="972" height="589"  .w-50 .left}
@@ -373,6 +407,7 @@ This watchlist includes science fiction as well as stories about real people and
 **Analysis:** ----  
 **Final recommendation:** ----
 
+<div style="clear: both;"></div> 
 ### Final thoughts
 
 These films and shows can make the computer science journey more engaging, especially when you are just getting started. They can introduce new ideas, encourage curiosity, and help you stay motivated as you build your skills and work on your own projects.
