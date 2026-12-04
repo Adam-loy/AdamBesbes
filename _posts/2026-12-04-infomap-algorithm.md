@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Infomap Algorithm and the Map Equation"
-date: 2026-12-04 16:49:00 +0100
+date: 2026-12-04 21:49:00 +0100
 categories: [Computer Science, Graphs, Network Science]
 tags: [infomap, community-detection, network-science, graph-theory]
 description: "A concise introduction to Infomap and the map equation, with a worked network example."
