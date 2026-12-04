@@ -6,6 +6,9 @@ categories: [Research, Software Engineering]
 tags: [research-papers, software-engineering, academic-reading, artificial-intelligence, literature-review]
 description: "A practical approach to reading research papers: use AI for assistance when it helps, but keep your own understanding and critical thinking at the centre."
 ---
+
+
+<div markdown="1" style="text-align: ; text-justify: inter-word;">
 Reading research papers is challenging, especially in Software Engineering, where papers can introduce complex architectures, algorithmes, frameworks, methodologies, experiments, and technologies.
 
 Research papers are often written in a condensed style because of publication limitation and their intended audience, which is assumed to already have some knowledge of the research area.
@@ -327,6 +330,7 @@ Read with a purpose, question the authors' assumptions, verify their claims, and
 
 The objective is not simply to read more research papers. It is to become better at understanding research, identifying valuable contributions, and developing ideas of your own.
 
+</div>
 ## References and Further Reading
 
 - William G. Griswold, [*How to Read an Engineering Research Paper*](https://cseweb.ucsd.edu/~wgg/CSE210/howtoread.html), CSE, University of California San Diego.

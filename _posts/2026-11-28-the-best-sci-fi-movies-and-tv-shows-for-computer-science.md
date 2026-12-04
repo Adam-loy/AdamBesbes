@@ -8,6 +8,7 @@ description: "A watchlist designed to inspire your computer science journey—ex
 ---
 
 
+<div markdown="1" style="text-align: ; text-justify: inter-word;">
 Hello everyone!
 
 Today, I want to share my perspective on some of the best movies and TV shows to watch while studying computer science. Along with each recommendation, I’ll look at the ideas behind the story and suggest how viewers at different stages of their journey might get something from it.
@@ -23,13 +24,44 @@ This watchlist includes science fiction as well as stories about real people and
 - **AI and robotics:** Stories about artificial intelligence, robots, and what it means to be human.
 - **Cybersecurity and surveillance:** Stories about privacy, hacking, and digital monitoring.
 
+### Lucy
+
+![Lucy](/assets/img/Sci-Fi/lucy.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** yes    
+**Analysis:** ---   
+**Final recommendation:** ----
+
+<div style="clear: both;"></div> 
+
+### The Imitation Game
+
+![The Imitation Game](/assets/img/Sci-Fi/imitationgame.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Movie  
+**Recommendation:** absolutly  
+**Analysis:** ----  
+**Final recommendation:** ----
+
+<div style="clear: both;"></div> 
+### Citizenfour
+
+![Citizenfour](/assets/img/Sci-Fi/citizenfour.jpeg){: width="972" height="589"  .w-50 .left}
+
+**Type:** Documentary  
+**Recommendation:** yes   
+**Analysis:** ----  
+**Final recommendation:** ----
+
+<div style="clear: both;"></div> 
+
 ### 3 Body Problem
 
 ![3 Body Problem](/assets/img/Sci-Fi/3bodyproblem.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -40,7 +72,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -51,7 +82,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -61,30 +91,18 @@ This watchlist includes science fiction as well as stories about real people and
 ![Black Mirror](/assets/img/Sci-Fi/blackmirror.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** yes for the last season  
 **Analysis:** ----  
 **Final recommendation:** ----
 
 <div style="clear: both;"></div> 
-### Citizenfour
 
-![Citizenfour](/assets/img/Sci-Fi/citizenfour.jpeg){: width="972" height="589"  .w-50 .left}
-
-**Type:** Documentary  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-<div style="clear: both;"></div> 
 ### Devs
 
 ![Devs](/assets/img/Sci-Fi/devs.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** yes but make it quickly
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -94,8 +112,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![Ex Machina](/assets/img/Sci-Fi/exmachina.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** Not realy  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -105,8 +122,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![Ghost in the Shell](/assets/img/Sci-Fi/ghostintheshell.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** yes and search online for the title  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -117,7 +133,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -128,29 +143,17 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
 <div style="clear: both;"></div> 
-### The Imitation Game
 
-![The Imitation Game](/assets/img/Sci-Fi/imitationgame.jpeg){: width="972" height="589"  .w-50 .left}
-
-**Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
-**Analysis:** ----  
-**Final recommendation:** ----
-
-<div style="clear: both;"></div> 
 ### M3GAN
 
 ![M3GAN](/assets/img/Sci-Fi/m3gan.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -160,8 +163,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![The Matrix](/assets/img/Sci-Fi/matrix.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** old is gold  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -171,8 +173,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![Mr. Robot](/assets/img/Sci-Fi/mrrobot.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** yes
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -183,7 +184,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -194,7 +194,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -204,8 +203,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![Person of Interest](/assets/img/Sci-Fi/personofinterest.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** yes  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -216,7 +214,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -227,7 +224,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -238,7 +234,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -249,7 +244,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -260,7 +254,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -270,8 +263,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![Snowden](/assets/img/Sci-Fi/snowden.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** yes  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -282,7 +274,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -293,7 +284,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -303,8 +293,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![The Amateur](/assets/img/Sci-Fi/theamateur.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** yes  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -314,8 +303,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![The Creator](/assets/img/Sci-Fi/thecreator.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** acceptable  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -326,7 +314,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -337,7 +324,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -348,7 +334,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -359,7 +344,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -370,7 +354,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** Movie  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -380,8 +363,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![Upgrade](/assets/img/Sci-Fi/upgrade.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** Movie  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** No ? 
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -392,7 +374,6 @@ This watchlist includes science fiction as well as stories about real people and
 
 **Type:** TV series  
 **Recommendation:** ----  
-**Best for:** ----  
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -402,8 +383,7 @@ This watchlist includes science fiction as well as stories about real people and
 ![Westworld](/assets/img/Sci-Fi/westworld.jpeg){: width="972" height="589"  .w-50 .left}
 
 **Type:** TV series  
-**Recommendation:** ----  
-**Best for:** ----  
+**Recommendation:** Yes
 **Analysis:** ----  
 **Final recommendation:** ----
 
@@ -416,3 +396,6 @@ If you are at an intermediate level, try connecting what you watch to what you a
 {: style="text-align: justify;"}
 And if you have more experience, there is always another area to explore. A story about computing history might lead you toward cryptography, artificial intelligence, or a new project of your own.
 {: style="text-align: justify;"}
+
+
+<div markdown="1" style="text-align: ; text-justify: inter-word;">
