@@ -107,7 +107,7 @@ The visit rates sum to \(1\).
 
 ### 2. One-module partition \(M_1\)
 
-First, put all six nodes in one module. The walker never changes modules, so \(q_{\curvearrowright}=0\) and the index-codebook term is zero. The module codebook is used at rate \(1\).
+First, put all six nodes in one module. The walker never changes modules, so ($$ q_{\curvearrowright}=0 $$) and the index-codebook term is zero. The module codebook is used at rate \(1\).
 {: style="text-align: justify;"}
 
 Its entropy is:
