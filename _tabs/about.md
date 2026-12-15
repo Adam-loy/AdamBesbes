@@ -16,5 +16,5 @@ Visit my website [Adam Besbes](https://adam-loy.github.io/BesbesAdam/) where you
 - Networked systems
 - Academic software development
 
-> **Note:** This site is new, so I will publish and begin blogging soon. Stay tuned!
+> **Note:** wait for more to come!
 {: .prompt-danger }
