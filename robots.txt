@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adam-loy.github.io/AdamBesbes/sitemap.xml
