@@ -47,7 +47,7 @@ This watchlist includes science fiction as well as stories about real people and
 <input type="search" id="watch-search" placeholder="e.g. Matrix or TV series" autocomplete="off"></p>
 <p class="mindex-status" role="status"></p>
 <ul>
-<li><a href="#3-body-problem">3 Body Problem</a> <small>TV series</small></li>
+<li><a href="#body-problem">3 Body Problem</a> <small>TV series</small></li>
 <li><a href="#altered-carbon">Altered Carbon</a> <small>TV series</small></li>
 <li><a href="#the-amateur">The Amateur</a> <small>Movie</small></li>
 <li><a href="#artificial">Artificial</a> <small>Movie</small></li>
@@ -146,7 +146,7 @@ This watchlist includes science fiction as well as stories about real people and
 <div class="mdeck-card" markdown="1">
 
 ### 3 Body Problem
-{: #3-body-problem }
+{: #body-problem }
 
 ![3 Body Problem](/assets/img/Sci-Fi/3bodyproblem.jpeg){: width="972" height="589"  .w-50 .left}
 
