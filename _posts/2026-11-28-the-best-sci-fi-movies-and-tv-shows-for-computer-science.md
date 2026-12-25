@@ -604,7 +604,7 @@ This watchlist includes science fiction as well as stories about real people and
     show(current + d);
     history.replaceState(history.state, '', '#' + cards[current].querySelector('h3').id);
   }
-  // Jump to a card when its heading is linked (e.g. from the table of contents)
+    /* Jump to a card when its heading is linked (e.g. from the table of contents) */
   function fromHash() {
     var id = decodeURIComponent(location.hash.slice(1));
     cards.forEach(function (card, i) {
